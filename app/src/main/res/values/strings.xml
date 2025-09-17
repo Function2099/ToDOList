@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">To-do_list</string>
+    <string name="mainUIText">代辦事項</string>
+    <string name="Add">+</string>
+    <string name="DeleteToDoList">刪除代辦事項</string>
+    <string name="CategoryType">類別管理</string>
+    <string name="date">日期</string>
+    <string name="comment">內容</string>
+    <string name="Type">類別</string>
+    <string name="Check">勾選</string>
+    <string name="RestoreDefaultType">恢復默認類別</string>
+    <string name="AddType">新增類別</string>
+    <string name="EnterNewType">請輸入新類別</string>
+    <string name="EnterNumber">請輸入編號</string>
+    <string name="DeleteType">刪除類別</string>
+    <string name="AllType">全部類別</string>
+    <string name="ComeBack">回到主介面</string>
+    <string name="AddNewToDo">新增代辦事項</string>
+    <string name="SelectDate">點此選擇日期</string>
+    <string name="SelectType">選擇類別</string>
+    <string name="EventDescription">事項說明</string>
+    <string name="FinishSave">完成儲存</string>
+
+</resources>
